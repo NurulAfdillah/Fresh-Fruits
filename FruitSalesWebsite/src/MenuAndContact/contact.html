@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <div class="mx-auto w-full">
+        <!-- HEADER START -->
+        <header class="fixed top-0 right-0 left-0 z-50 w-full bg-white/80 backdrop-blur-lg border-b border-emerald-100 shadow-sm">
+            <nav class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-16">
+                    <a class="flex items-center px-4 space-x-2" href="../home.html">
+                        <div class="bg-linear-to-br from-emerald-500 to-teal-600 p-2 rounded-lg transform group-hover:scale-110 transition-transform duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-leaf h-6 w-6 text-white"
+                                aria-hidden="true">
+                                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+                            </svg>
+                        </div>
+                        <span class="text-xl font-bold bg-linear-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent">Fresh Fruits</span>
+                    </a>
+                    <div id="nav-menu"
+                        class="fixed top-16 right-0 w-40 h-screen bg-white shadow-lg transform translate-x-full transition-transform duration-300 ease-in-out flex flex-col text-left
+                        
+                        sm:static sm:flex-row sm:items-center sm:bg-transparent sm:space-x-1 sm:h-auto sm:w-auto sm:translate-x-0 sm:shadow-none">
+                        <a class="px-4 py-2 rounded-lg font-medium transition-all duration-300 text-gray-600 hover:bg-emerald-50 hover:text-emerald-600"
+                            href="../home.html">Home</a>
+                        <a class="px-4 py-2 rounded-lg font-medium transition-all duration-300  text-gray-600 hover:bg-emerald-50 hover:text-emerald-600"
+                            href="menu.html">Menu</a>
+                        <a class=" font-medium transition-all duration-300 px-4 py-2 sm:rounded-lg sm:bg-emerald-100 sm:text-emerald-700"
+                            href="contact.html">Contact</a>
+                    </div>
+                    <button id="humburger"
+                        class="inline-flex pr-4 items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 hover:bg-accent hover:text-accent-foreground h-9 w-9 sm:hidden">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-menu h-6 w-6 text-emerald-600" aria-hidden="true">
+                            <path d="M4 12h16"></path>
+                            <path d="M4 18h16"></path>
+                            <path d="M4 6h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </nav>
+        </header>
+        <!-- HEADER ENDED -->
+
+        <!-- CONTACT CONTENT START -->
+        <div class="min-h-screen bg-linear-to-br from-emerald-50 via-white to-teal-50">
+            <div class="mt-16">
+                <section class="bg-[url(img/fruits-IMG.jpg)] bg-cover bg-center text-white py-9 overflow-hidden max-w-full">
+                    <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                        <h1 class="text-4xl sm:text-5xl font-bold mb-4">Contact Us</h1>
+                        <p class="text-xl text-emerald-50 max-w-2xl mx-auto">Have questions? We're here to help!</p>
+                    </div>
+                </section>
+            </div>
+            
+            <section class="container mx-auto px-4 sm:px-6 lg:px-8 py-20">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+                    <div>
+                        <div class="rounded-xl border bg-card text-card-foreground shadow-2xl border-emerald-100">
+                            <div class="p-8">
+                                <h2 class="text-2xl font-bold text-gray-900 mb-6">Send Message</h2>
+                                <!-- Form Contact Start -->
+                                <form class="space-y-6">
+                                    <div class="space-y-2">
+                                        <label
+                                            class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-gray-700"
+                                            for="name">Name</label>
+                                        <input
+                                            class="flex h-9 w-full rounded-md border bg-transparent px-3 py-1 text-base shadow-sm transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50 md:text-sm border-emerald-200 focus:border-emerald-500 focus:ring-emerald-500"
+                                            id="name" placeholder="Enter Your Name" required="" value="" name="name">
+                                    </div>
+                                    <div class="space-y-2">
+                                        <label
+                                            class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-gray-700"
+                                            for="email">Email</label>
+                                        <input
+                                            class="flex h-9 w-full rounded-md border bg-transparent px-3 py-1 text-base shadow-sm transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50 md:text-sm border-emerald-200 focus:border-emerald-500 focus:ring-emerald-500"
+                                            id="email" placeholder="email@example.com" required="" type="email" value=""
+                                            name="email">
+                                    </div>
+                                    <div class="space-y-2">
+                                        <label
+                                            class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-gray-700"
+                                            for="phone">Phone number</label>
+                                        <input
+                                            class="flex h-9 w-full rounded-md border bg-transparent px-3 py-1 text-base shadow-sm transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50 md:text-sm border-emerald-200 focus:border-emerald-500 focus:ring-emerald-500"
+                                            id="phone" placeholder="08xxxxxxxxxx" required="" type="tel" value=""
+                                            name="phone">
+                                    </div>
+                                    <div class="space-y-2">
+                                        <label
+                                            class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-gray-700"
+                                            for="message">Message</label>
+                                        <textarea
+                                            class="flex min-h-15 w-full rounded-md border bg-transparent px-3 py-2 text-base shadow-sm placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50 md:text-sm border-emerald-200 focus:border-emerald-500 focus:ring-emerald-500 resize-none"
+                                            id="message" name="message" placeholder="Write your message here..."
+                                            rows="5" required=""></textarea>
+                                    </div>
+                                    <button
+                                        class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md font-medium focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:bg-primary/90 h-9 px-4 w-full bg-linear-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105 py-6 text-lg"
+                                        type="submit">Send Message</button>
+                                </form>
+                                <!-- Form Contact Ended -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-6">
+                        <!-- Container Contact Information Start -->
+                        <div>
+                            <h2 class="text-2xl font-bold text-gray-900 mb-6">Contact Information</h2>
+
+                            <!-- Contact Information Start -->
+                            <div class="space-y-4">
+                                <div
+                                    class="rounded-xl border bg-card text-card-foreground shadow hover:shadow-lg transition-shadow duration-300 border-emerald-100">
+                                    <div class="p-6 flex items-start space-x-4">
+                                        <div
+                                            class="bg-linear-to-br from-emerald-100 to-teal-100 p-3 rounded-lg shrink-0">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round"
+                                                class="lucide lucide-map-pin h-6 w-6 text-emerald-600"
+                                                aria-hidden="true">
+                                                <path
+                                                    d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                                                </path>
+                                                <circle cx="12" cy="10" r="3"></circle>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <h3 class="font-semibold text-gray-900 mb-1">Address</h3>
+                                            <p class="text-gray-600">Jl. Raya Buah Segar No. 123</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div
+                                    class="rounded-xl border bg-card text-card-foreground shadow hover:shadow-lg transition-shadow duration-300 border-emerald-100">
+                                    <div class="p-6 flex items-start space-x-4">
+                                        <div
+                                            class="bg-linear-to-br from-emerald-100 to-teal-100 p-3 rounded-lg shrink-0">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round"
+                                                class="lucide lucide-mail h-6 w-6 text-emerald-600" aria-hidden="true">
+                                                <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                                                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <h3 class="font-semibold text-gray-900 mb-1">Email</h3>
+                                            <p class="text-gray-600">info@freshfruits.com</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div
+                                    class="rounded-xl border bg-card text-card-foreground shadow hover:shadow-lg transition-shadow duration-300 border-emerald-100">
+                                    <div class="p-6 flex items-start space-x-4">
+                                        <div
+                                            class="bg-linear-to-br from-emerald-100 to-teal-100 p-3 rounded-lg shrink-0">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round"
+                                                class="lucide lucide-phone h-6 w-6 text-emerald-600" aria-hidden="true">
+                                                <path
+                                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                                </path>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <h3 class="font-semibold text-gray-900 mb-1">WhatsApp</h3>
+                                            <p class="text-gray-600">+6281234567890</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div
+                                    class="rounded-xl border bg-card text-card-foreground shadow hover:shadow-lg transition-shadow duration-300 border-emerald-100">
+                                    <div class="p-6 flex items-start space-x-4">
+                                        <div
+                                            class="bg-linear-to-br from-emerald-100 to-teal-100 p-3 rounded-lg shrink-0">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round"
+                                                class="lucide lucide-clock h-6 w-6 text-emerald-600" aria-hidden="true">
+                                                <circle cx="12" cy="12" r="10"></circle>
+                                                <polyline points="12 6 12 12 16 14"></polyline>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <h3 class="font-semibold text-gray-900 mb-1">Operating Hours</h3>
+                                            <p class="text-gray-600">Monday - Sunday : 08.00 AM - 20.00 PM</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Contact Information Ended -->
+
+                        </div>
+                        <!-- Container Contact Information Ended -->
+
+                        <div class="rounded-xl text-card-foreground bg-linear-to-r from-green-500 to-green-600 border-0 shadow-xl">
+                            <div class="p-8 text-center text-white">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-message-circle h-12 w-12 mx-auto mb-4"
+                                    aria-hidden="true">
+                                    <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path>
+                                </svg>
+                                <h3 class="text-xl font-bold mb-2">Live chat support via WhatsApp</h3>
+                                <p class="mb-6 text-green-50">Get faster responses via WhatsApp</p>
+                                <button
+                                    class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 h-9 px-4 py-2 bg-white text-green-600 hover:bg-gray-100 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-message-circle mr-2 h-5 w-5"
+                                        aria-hidden="true">
+                                        <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path>
+                                    </svg>Order via WhatsApp
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Location Section Start -->
+            <section class="container mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+                <div
+                    class="rounded-xl border bg-card text-card-foreground shadow-2xl border-emerald-100 overflow-hidden">
+                    <div class="bg-linear-to-r from-emerald-100 to-teal-100 h-96 flex items-center justify-center">
+                        <div class="text-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2 stroke-linecap=" round"
+                                stroke-linejoin="round"
+                                class="lucide lucide-map-pin h-16 w-16 text-emerald-600 mx-auto mb-4"
+                                aria-hidden="true">
+                                <path
+                                    d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                                </path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <p class="text-gray-700 font-medium">Location map</p>
+                            <p class="text-gray-500 text-sm mt-2">Visit our store at the address listed</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Location Section Ended -->
+
+        </div>
+        <!-- CONTACT CONTENT ENDED -->
+
+        <!-- FOOTER HOME START -->
+        <footer class="bg-linear-to-br from-emerald-900 via-emerald-800 to-teal-900 text-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-2">
+                            <div class="bg-white/10 p-2 rounded-lg backdrop-blur-sm"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-leaf h-6 w-6 text-emerald-300"
+                                    aria-hidden="true">
+                                    <path
+                                        d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z">
+                                    </path>
+                                    <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+                                </svg>
+                            </div>
+                            <span class="text-xl font-bold">Fresh Fruits</span>
+                        </div>
+                        <p class="text-emerald-100 text-sm leading-relaxed">Natural Freshness in Every Fruit</p>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-semibold mb-4 text-emerald-300">Quick Links</h3>
+                        <ul class="space-y-2">
+                            <li>
+                                <a class="text-emerald-100 hover:text-white transition-colors duration-300 text-sm"
+                                    href="../home.html" data-discover="true">Home</a>
+                            </li>
+                            <li>
+                                <a class="text-emerald-100 hover:text-white transition-colors duration-300 text-sm"
+                                    href="menu.htmL" data-discover="true">Menu</a>
+                            </li>
+                            <li>
+                                <a class="text-emerald-100 hover:text-white transition-colors duration-300 text-sm"
+                                    href="contact.html" data-discover="true">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-semibold mb-4 text-emerald-300">Contact Us</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start space-x-3"><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                    height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round"
+                                    class="lucide lucide-map-pin h-5 w-5 text-emerald-300 shrink-0 mt-0.5"
+                                    aria-hidden="true">
+                                    <path
+                                        d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                                    </path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                <span class="text-emerald-100 text-sm">Jl. Raya Buah Segar No. 123</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    class="lucide lucide-mail h-5 w-5 text-emerald-300 shrink-0 mt-0.5"
+                                    aria-hidden="true">
+                                    <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                </svg>
+                                <span class="text-emerald-100 text-sm">info@freshfuits.com</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    class="lucide lucide-clock h-5 w-5 text-emerald-300 shrink-0 mt-0.5"
+                                    aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                <span class="text-emerald-100 text-sm">Monday - Sunday : 08.00 AM - 20.00 PM</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mt-12 pt-8 border-t border-emerald-700/50 text-center">
+                    <p class="text-emerald-200 text-sm">© 2026 Fresh Fruits. All Rights Reserved</p>
+                </div>
+            </div>
+        </footer>
+        <!-- FOOTER HOME ENDED -->
+
+        <button class="fixed bottom-6 right-6 z-50 bg-linear-to-br from-green-500 to-green-600 text-white p-4 rounded-full shadow-2xl hover:shadow-green-500/50 hover:scale-110 transition-all duration-300 group animate-bounce" aria-label="Hubungi via WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-message-circle h-6 w-6 group-hover:rotate-12 transition-transform duration-300"
+                aria-hidden="true">
+                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path>
+            </svg>
+            <span class="absolute -top-1 -right-1 flex h-3 w-3">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
+            </span>
+        </button>
+
+        <section aria-label="Notifications alt+T" tabindex="-1" aria-live="polite" aria-relevant="additions text"  aria-atomic="false"></section>
+    </div>
+
+    <div id="overlay" class="fixed inset-0 bg-black/30 hidden sm:hidden"></div>
+
+    <!-- Link JS -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

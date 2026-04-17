@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>menu</title>
+
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <div class="mx-auto w-full">
+
+        <!-- HEADER START -->
+        <header class="fixed top-0 left-0 right-0 z-50 w-full bg-white/80 backdrop-blur-lg border-b border-emerald-100 shadow-sm">
+            <nav class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-16">
+                    <a class="flex items-center space-x-2" href="../home.html">
+                        <div class="bg-linear-to-br from-emerald-500 to-teal-600 p-2 rounded-lg transform group-hover:scale-110 transition-transform duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-leaf h-6 w-6 text-white"
+                                aria-hidden="true">
+                                <path
+                                    d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z">
+                                </path>
+                                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+                            </svg>
+                        </div>
+                        <span class="text-xl font-bold bg-linear-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent">Fresh Fruits</span>
+                    </a>
+
+                    <div id="nav-menu" 
+                        class="fixed top-16 right-0 w-40 h-screen bg-white shadow-lg transform translate-x-full transition-transform duration-300 ease-in-out flex flex-col text-left
+                        
+                        sm:static sm:flex-row sm:items-center sm:bg-transparent sm:space-x-1 sm:h-auto sm:w-auto sm:translate-x-0 sm:shadow-none">
+                        <a class="px-4 py-2 rounded-lg font-medium transition-all duration-300 text-gray-600 hover:bg-emerald-50 hover:text-emerald-600"
+                            href="../home.html">Home</a>
+                        <a class="font-medium transition-all duration-300 px-4 py-2 sm:rounded-lg sm:bg-emerald-100 sm:text-emerald-700"
+                            href="menu.html">Menu</a>
+                        <a class="px-4 py-2 rounded-lg font-medium transition-all duration-300 text-gray-600 hover:bg-emerald-50 hover:text-emerald-600"
+                            href="contact.html">Contact</a>
+                    </div>
+
+                    <button id="humburger"
+                            class="inline-flex pr-4 items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 hover:bg-accent hover:text-accent-foreground h-9 w-9 sm:hidden">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-menu h-6 w-6 text-emerald-600" aria-hidden="true">
+                            <path d="M4 12h16"></path>
+                            <path d="M4 18h16"></path>
+                            <path d="M4 6h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </nav>
+        </header>
+        <!-- HEADER ENDED -->
+
+        <!-- COUNTENER CONTENT MENU START -->
+        <div class="min-h-screen  bg-linear-to-br from-emerald-50 via-white to-teal-50  "> 
+            <div class="mt-16">
+                <section class="bg-[url(img/fruits-IMG.jpg)] bg-cover bg-center text-white overflow-hidden max-w-full py-9">
+                    <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                        <h1 class="text-4xl sm:text-5xl font-bold mb-4">Fresh Fruits Menu </h1>
+                        <p class="text-xl text-emerald-50 max-w-2xl mx-auto ">Choose your favorite fruit salad and order directly via WhatsApp</p>
+                    </div>
+                </section>
+            </div>
+
+            <div class="my-18">
+                <!-- SECTION CARD MENU START -->
+                <section class="container mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+                    <!-- Container Card Menu Start-->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- Card Menu 1 Start -->
+                        <div class="rounded-xl mx-auto max-w-sm border bg-card text-card-foreground shadow group hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border-emerald-100 overflow-hidden sm:mx-0">
+                                
+                            <!-- IMG Card Menu 1 Start -->
+                            <div class="flex flex-col space-y-1.5 p-0">
+                                <div class="relative overflow-hidden aspect-square">
+                                    <img alt="Salat Buah Spesial" class="max-w-full h-auto object-cover group-hover:scale-110 transition-transform duration-500" src="../img/orange.jpg">
+                                    <div class="absolute top-3 right-3">
+                                        <div class="inline-flex items-center rounded-md border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg">Special</div>
+                                    </div>
+                                    <div class="absolute inset-0 bg-linear-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                                </div>
+                            </div>
+                            <!-- IMG Card Menu 1 Ended -->
+                            
+                            <!-- Stars Card Menu 1 Start-->
+                            <div class="p-6 space-y-3">
+                                <h3 class="text-xl font-bold text-gray-900 group-hover:text-emerald-600 transition-colors duration-300">Orange</h3>
+                                <p class="text-gray-600 text-sm leading-relaxed">Fresh juicy oranges with vibrant flavor and high vitamin C</p>
+                                <div class="flex items-center justify-between pt-2">
+                                    <span class="text-2xl font-bold bg-linear-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent">$ 6.9</span>
+                                        <div class="flex gap-1">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round"
+                                                class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                                aria-hidden="true">
+                                            <path
+                                                    d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round"
+                                                class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                                aria-hidden="true">
+                                            <path
+                                                    d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round"
+                                                class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                                aria-hidden="true">
+                                            <path
+                                                    d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round"
+                                                class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                                aria-hidden="true">
+                                            <path
+                                                    d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round"
+                                                class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                                aria-hidden="true">
+                                            <path
+                                                    d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Stars Card Menu 1 Ended -->
+
+                            <!-- Container Button Card Menu 1 Start -->
+                            <div class="flex items-center p-6 pt-0">
+
+                                <!-- Button Card Menu 1 Start -->
+                                <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:bg-primary/90 h-9 px-4 py-2 w-full bg-linear-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag mr-2 h-5 w-5" aria-hidden="true">
+                                        <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                                        <path d="M3 6h18"></path>
+                                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                                    </svg>Order via WhatsApp
+                                </button>
+                                <!-- Button Card Menu 1 Ended -->
+
+                            </div>
+                            <!-- Container Button Card Menu 1 Ended -->
+
+                        </div>
+                        <!-- Card Menu 1 Ended -->
+
+
+                        <!-- Card Menu 2 Start -->
+                        <div class="rounded-xl mx-auto max-w-sm border bg-card text-card-foreground shadow group hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border-emerald-100 overflow-hidden sm:mx-0">
+                            
+                            <!-- IMG Card Menu 2 Start -->
+                            <div class="flex flex-col space-y-1.5 p-0">
+                                <div class="relative overflow-hidden aspect-square">
+                                    <img alt="Salat Buah Tropis" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="../img/mangosteen.jpg">
+                                    <div class="absolute top-3 right-3">
+                                        <div class="inline-flex items-center rounded-md border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg">Regular</div>
+                                    </div>
+                                    <div class="absolute inset-0 bg-linear-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                                </div>
+                            </div>
+                            <!-- IMG Card Menu 2 Ended -->
+
+                            <!-- Stars Card Menu 2 Start-->
+                            <div class="p-6 space-y-3">
+                                <h3 class="text-xl font-bold text-gray-900 group-hover:text-emerald-600 transition-colors duration-300">Mangosteen</h3>
+                                <p class="text-gray-600 text-sm leading-relaxed">Fresh mangosteen with sweet flavor, soft texture, rich natural antioxidants</p>
+                                <div class="flex items-center justify-between pt-2">
+                                    <span class="text-2xl font-bold bg-linear-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent">$ 5.3</span>
+                                    <div class="flex gap-1">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round"
+                                                class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                                aria-hidden="true">
+                                            <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"> </path>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round"
+                                                class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                                aria-hidden="true">
+                                            <path
+                                                    d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round"
+                                                class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                                aria-hidden="true">
+                                            <path
+                                                    d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round"
+                                                class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                                aria-hidden="true">
+                                            <path
+                                                    d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round"
+                                                class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                                aria-hidden="true">
+                                            <path
+                                                    d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Stars Card Menu 2 Ended-->
+                                
+
+                            <!-- Container Button Card Menu 2 Start -->
+                            <div class="flex items-center p-6 pt-0">
+                                    
+                                <!-- Button Card Menu 2 Start -->
+                                <button
+                                        class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:bg-primary/90 h-9 px-4 py-2 w-full bg-linear-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"><svg
+                                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round" class="lucide lucide-shopping-bag mr-2 h-5 w-5"
+                                            aria-hidden="true">
+                                        <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                                        <path d="M3 6h18"></path>
+                                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                                    </svg>Order via WhatsApp
+                                </button>
+                                <!-- Button Card Menu 2 Ended -->
+
+                            </div>
+                            <!-- Container Button Card Menu 2 Ended -->
+
+                        </div>
+                        <!-- Card Menu 2 Ended -->
+
+
+                        <!-- Card Menu 3 Start -->
+                        <div class="rounded-xl mx-auto max-w-sm border bg-card text-card-foreground shadow group hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border-emerald-100 overflow-hidden sm:mx-0">
+                            <!-- IMG Card Menu 3 Start -->
+                            <div class="flex flex-col space-y-1.5 p-0">
+                                <div class="relative overflow-hidden aspect-square">
+                                    <img alt="Salat Buah Premium" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                                        src="../img/banana.jpg">
+                                    <div class="absolute top-3 right-3">
+                                        <div class="inline-flex items-center rounded-md border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg">
+                                            Premium</div>
+                                    </div>
+                                    <div class="absolute inset-0 bg-linear-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                                </div>
+                            </div>
+                            <!-- IMG Card Menu 3 Ended -->
+
+                            <!-- Stars Card Menu 3 Start-->
+                            <div class="p-6 space-y-3">
+
+                                <h3 class="text-xl font-bold text-gray-900 group-hover:text-emerald-600 transition-colors duration-300">Banana</h3>
+                                <p class="text-gray-600 text-sm leading-relaxed">Fresh bananas with natural sweetness, soft texture, energy boosting fruit</p>
+                                <div class="flex items-center justify-between pt-2">
+                                    <span class="text-2xl font-bold bg-linear-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent">$ 7.2</span>
+                                    <div class="flex gap-1">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"
+                                            class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                            aria-hidden="true">
+                                            <path
+                                                d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"
+                                            class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                            aria-hidden="true">
+                                            <path
+                                                d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"
+                                            class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                            aria-hidden="true">
+                                            <path
+                                                d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"
+                                            class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                            aria-hidden="true">
+                                            <path
+                                                d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"
+                                            class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                            aria-hidden="true">
+                                            <path
+                                                d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Stars Card Menu 3 Ended-->
+
+                            <!-- Container Button Card Menu 3 Start -->
+                            <div class="flex items-center p-6 pt-0">
+
+                                <!-- Button Card Menu 3 Start -->
+                                <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:bg-primary/90 h-9 px-4 py-2 w-full bg-linear-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105">
+                                    <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-shopping-bag mr-2 h-5 w-5"
+                                        aria-hidden="true">
+                                        <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                                        <path d="M3 6h18"></path>
+                                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                                    </svg>Order via WhatsApp
+                                </button>  
+                                <!-- Button Card Menu 3 Ended -->
+
+                            </div>
+                            <!-- Container Button Card Menu 3 Ended -->
+                        </div>
+                        <!-- Card Menu 3 Ended -->
+
+
+                        <!-- Card Menu 4 Start -->
+                        <div class="rounded-xl mx-auto max-w-sm border bg-card text-card-foreground shadow group hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border-emerald-100 overflow-hidden sm:mx-0">
+                            
+                            <!-- IMG Card Menu 4 Start -->
+                            <div class="flex flex-col space-y-1.5 p-0">
+                                <div class="relative overflow-hidden aspect-square">
+                                    <img alt="Salat Buah Deluxe" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                                        src="../img/apple.jpg">
+                                    <div class="absolute top-3 right-3">
+                                        <div class="inline-flex items-center rounded-md border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg"> Premium</div>
+                                    </div>
+                                    <div class="absolute inset-0 bg-linear-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"> </div>
+                                </div>
+                            </div>
+                            <!-- IMG Card Menu 4 Ended -->
+
+                            <!-- Stars Card Menu 4 Start-->
+                            <div class="p-6 space-y-3">
+                                <h3 class="text-xl font-bold text-gray-900 group-hover:text-emerald-600 transition-colors duration-300">Apple</h3>
+                                <p class="text-gray-600 text-sm leading-relaxed">Crisp fresh apples with natural sweetness, juicy bite, daily healthy choice</p>
+                                <div class="flex items-center justify-between pt-2">
+                                    <span class="text-2xl font-bold bg-linear-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent">$ 7.7</span>
+                                    <div class="flex gap-1">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"
+                                            class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                            aria-hidden="true">
+                                            <path
+                                                d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"
+                                            class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                            aria-hidden="true">
+                                            <path
+                                                d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"
+                                            class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                            aria-hidden="true">
+                                            <path
+                                                d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"
+                                            class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                            aria-hidden="true">
+                                            <path
+                                                d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"
+                                            class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                            aria-hidden="true">
+                                            <path
+                                                d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Stars Card Menu 4 Ended-->
+
+                            <!-- Container Button Card Menu 4 Start -->
+                            <div class="flex items-center p-6 pt-0">
+
+                                <!-- Button Card Menu 4 Start -->
+                                <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:bg-primary/90 h-9 px-4 py-2 w-full bg-linear-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-shopping-bag mr-2 h-5 w-5"
+                                        aria-hidden="true">
+                                        <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                                        <path d="M3 6h18"></path>
+                                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                                    </svg>Order via WhatsApp
+                                </button>
+                                <!-- Button Card Menu 4 Ended -->
+
+                            </div>
+                            <!-- Container Button Card Menu 4 Ended -->
+
+                        </div>
+                        <!-- Card Menu 4 Ended -->
+
+
+                        <!-- Card Menu 5 Start -->
+                        <div class="rounded-xl mx-auto max-w-sm border bg-card text-card-foreground shadow group hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border-emerald-100 overflow-hidden sm:mx-0">
+                            
+                            <!-- IMG Card Menu 5 Start -->
+                            <div class="flex flex-col space-y-1.5 p-0">
+                                <div class="relative overflow-hidden aspect-square"><img alt="Salat Buah Classic"
+                                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                                        src="../img/pineapple.jpg">
+                                    <div class="absolute top-3 right-3">
+                                        <div class="inline-flex items-center rounded-md border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg">Regular</div>
+                                    </div>
+                                    <div class="absolute inset-0 bg-linear-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                                </div>
+                            </div>
+                            <!-- IMG Card Menu 5 Ended -->
+
+                            <!-- Stars Card Menu 5 Start-->
+                            <div class="p-6 space-y-3">
+                                <h3 class="text-xl font-bold text-gray-900 group-hover:text-emerald-600 transition-colors duration-300">Pineapple</h3>
+                                <p class="text-gray-600 text-sm leading-relaxed">Fresh pineapple with tropical sweetness, juicy texture, refreshing taste</p>
+                                <div class="flex items-center justify-between pt-2">
+                                    <span class="text-2xl font-bold bg-linear-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent">$ 5.8</span>
+                                    <div class="flex gap-1"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"
+                                            class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                            aria-hidden="true">
+                                            <path
+                                                d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"
+                                            class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                            aria-hidden="true">
+                                            <path
+                                                d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"
+                                            class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                            aria-hidden="true">
+                                            <path
+                                                d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"
+                                            class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                            aria-hidden="true">
+                                            <path
+                                                d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"
+                                            class="lucide lucide-star h-4 w-4 fill-yellow-400 text-yellow-400"
+                                            aria-hidden="true">
+                                            <path
+                                                d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                                            </path>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Stars Card Menu 5 Ended-->
+
+                            <!-- Container Button Card Menu 5 Start -->
+                            <div class="flex items-center p-6 pt-0">
+
+                                <!-- Button Card Menu 5 Start -->
+                                <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:bg-primary/90 h-9 px-4 py-2 w-full bg-linear-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-shopping-bag mr-2 h-5 w-5"
+                                        aria-hidden="true">
+                                        <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                                        <path d="M3 6h18"></path>
+                                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                                    </svg>Order via WhatsApp
+                                </button>
+                                <!-- Button Card Menu 5 Ended -->
+
+                            </div>
+                            <!-- Container Button Card Menu 5 Ended -->
+
+                        </div>
+                        <!-- Card Menu 5 Ended -->
+
+                    </div>
+                    <!-- Container Card Menu Ended-->
+                </section>
+                <!-- SECTION CARD ENDED -->
+            </div>
+
+
+            <!-- FOOTER START -->
+            <footer class="bg-linear-to-br from-emerald-900 via-emerald-800 to-teal-900 text-white">
+                <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-2">
+                                <div class="bg-white/10 p-2 rounded-lg backdrop-blur-sm"><svg
+                                        xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-leaf h-6 w-6 text-emerald-300"
+                                        aria-hidden="true">
+                                        <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                                        <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+                                    </svg>
+                                </div>
+                                <span class="text-xl font-bold">Fresh Fruits</span>
+                            </div>
+                            <p class="text-emerald-100 text-sm leading-relaxed">Natural Freshness in Every Fruit</p>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold mb-4 text-emerald-300">Quick Links</h3>
+                            <ul class="space-y-2">
+                                <li>
+                                    <a class="text-emerald-100 hover:text-white transition-colors duration-300 text-sm" href="../home.html" data-discover="true">Home</a>
+                                </li>
+                                <li>
+                                    <a class="text-emerald-100 hover:text-white transition-colors duration-300 text-sm" href="menu.htmL" data-discover="true">Menu</a>
+                                </li>
+                                <li>
+                                    <a class="text-emerald-100 hover:text-white transition-colors duration-300 text-sm" href="contact.html" data-discover="true">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold mb-4 text-emerald-300">Contact Us</h3>
+                            <ul class="space-y-3">
+                                <li class="flex items-start space-x-3"><svg xmlns="http://www.w3.org/2000/svg"
+                                        width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-map-pin h-5 w-5 text-emerald-300 shrink-0 mt-0.5"
+                                        aria-hidden="true">
+                                        <path
+                                            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                                        </path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                    <span class="text-emerald-100 text-sm">Jl. Raya Buah Segar No. 123</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <svg xmlns="http://www.w3.org/2000/svg"
+                                        width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-mail h-5 w-5 text-emerald-300 shrink-0 mt-0.5"
+                                        aria-hidden="true">
+                                        <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                                        <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                    </svg>
+                                    <span class="text-emerald-100 text-sm">info@freshfuits.com</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-clock h-5 w-5 text-emerald-300 shrink-0 mt-0.5"
+                                        aria-hidden="true">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12 6 12 12 16 14"></polyline>
+                                    </svg>
+                                    <span class="text-emerald-100 text-sm">Monday - Sunday : 08.00 AM - 20.00 PM</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="mt-12 pt-8 border-t border-emerald-700/50 text-center">
+                        <p class="text-emerald-200 text-sm">© 2026 Fresh Fruits. All Rights Reserved</p>
+                    </div>
+                </div>
+            </footer>
+            <!-- FOOTER ENDED -->
+
+            <!-- ICON WA START -->
+            <button class="fixed bottom-6 right-6 z-50 bg-linear-to-br from-green-500 to-green-600 text-white p-4 rounded-full shadow-2xl hover:shadow-green-500/50 hover:scale-110 transition-all duration-300 group animate-bounce"
+                aria-label="Hubungi via WhatsApp">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-message-circle h-6 w-6 group-hover:rotate-12 transition-transform duration-300"
+                    aria-hidden="true">
+                    <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path>
+                </svg>
+                <span class="absolute -top-1 -right-1 flex h-3 w-3">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
+                </span>
+            </button>
+            <!-- ICON WA ENDED -->
+            
+            <section aria-label="Notifications alt+T" tabindex="-1" aria-live="polite" aria-relevant="additions text" aria-atomic="false"></section>
+
+        </div>
+        <!-- COUNTENER CONTENT MENU ENDED -->
+
+    </div>
+    <div id="overlay" class="fixed inset-0 bg-black/30 hidden sm:hidden"></div>
+
+    <!-- Link JS -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

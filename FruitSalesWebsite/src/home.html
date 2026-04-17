@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruit Sales Website {HOME}</title>
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="mx-auto w-full">
+        <!-- HEADER START -->
+        <header class="fixed top-0 right-0 left-0 z-50 w-full bg-white/80 backdrop-blur-lg border-b border-emerald-100 shadow-sm">
+            <nav class="container mx-auto md:px-4 sm:px-6 lg:px-8">
+                <div class="flex relative items-center justify-between  h-16">
+                    <a class="flex items-center px-4 space-x-2" href="home.html">
+                        <div class="bg-linear-to-br from-emerald-500 to-teal-600 p-2 rounded-lg transform group-hover:scale-110 transition-transform duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-leaf h-6 w-6 text-white"
+                                aria-hidden="true">
+                                <path
+                                    d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z">
+                                </path>
+                                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+                            </svg>
+                        </div>
+                        <span class="text-xl font-bold bg-linear-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent">Fresh Fruits</span>
+                    </a>
+
+                    <div id="nav-menu"
+                        class="fixed top-16 right-0 w-40 h-screen bg-white shadow-lg transform translate-x-full transition-transform duration-300 ease-in-out flex flex-col text-left
+                        
+                        sm:static sm:flex-row sm:items-center sm:bg-transparent sm:space-x-1 sm:h-auto sm:w-auto sm:translate-x-0 sm:shadow-none">
+                        <a class=" font-medium transition-all duration-300 px-4 py-2 sm:rounded-lg sm:bg-emerald-100 sm:text-emerald-700"
+                            href="home.html">Home</a>
+                        <a class="px-4 py-2 rounded-lg font-medium transition-all duration-300 text-gray-600 hover:bg-emerald-50 hover:text-emerald-600"
+                            href="MenuAndContact/menu.html">Menu</a>
+                        <a class="px-4 py-2 rounded-lg font-medium transition-all duration-300 text-gray-600 hover:bg-emerald-50 hover:text-emerald-600"
+                            href="MenuAndContact/contact.html">Contact</a>
+                    </div>
+                    <button id="humburger"
+                        class="inline-flex pr-4 items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 hover:bg-accent hover:text-accent-foreground h-9 w-9 sm:hidden">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-menu h-6 w-6 text-emerald-600" aria-hidden="true">
+                            <path d="M4 12h16"></path>
+                            <path d="M4 18h16"></path>
+                            <path d="M4 6h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </nav>
+        </header>
+        <!-- HEADER ENDED -->
+        
+
+        <!-- CONTAINER CONTENT HOME START  -->
+        <div class="min-h-screen">
+
+            <!-- CONTENT SECTION HOME START  -->
+            <div>
+                <!-- CONTENT HOME START  -->
+                <section class="max-w-full bg-[url(img/fruits.jpg)] bg-cover bg-center overflow-hidden">
+                    <div class="w-full bg-black/40">
+                        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-38">
+                            <div class="max-w-4xl mx-auto text-center py-8 rounded-2xl space-y-8 bg-linear-to-br from-green-50/75 via-green-200/75 to-green-300/75 ">
+                                <div class="inline-flex items-center px-4 py-2 bg-white rounded-full shadow-lg">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-leaf h-5 w-5 text-emerald-600 mr-2"
+                                        aria-hidden="true">
+                                        <path
+                                            d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z">
+                                        </path>
+                                        <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+                                    </svg>
+                                    <span class="text-sm font-medium text-emerald-700">100% Naturally Fresh
+                                        Fruits</span>
+                                </div>
+
+                                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
+                                    <span
+                                        class="bg-linear-to-br from-emerald-600 via-teal-600 to-lime-600 bg-clip-text text-transparent line-clamp-2">Natural
+                                        Freshness</span> in Every Fruit
+                                </h1>
+                                <p class="text-lg sm:text-xl text-gray-600 max-w-2xl mx-auto">Test description here</p>
+
+                                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+
+                                    <a href="MenuAndContact/contact.html">
+                                        <button
+                                            class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 disabled:pointer-events-none disabled:opacity-50 shadow h-10 rounded-md px-8 bg-emerald-600 hover:bg-emerald-700 text-white">Contact
+                                            Us</button>
+                                    </a>
+
+                                    <a href="MenuAndContact/menu.html">
+
+                                        <button
+                                            class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 disabled:pointer-events-none disabled:opacity-50 shadow-sm hover:bg-accent hover:text-accent-foreground h-10 rounded-md px-8 border-2 border-emerald-600 text-emerald-700">View
+                                            Menu</button>
+
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- CONTENT HOME ENDED -->
+
+            </div>
+            <!-- CONTENT SECTION HOME ENDED -->
+
+            <!-- ABOUT SECTION HOME START -->
+            <div class="max-w-full">
+                <div class=" bg-linear-to-br from-green-50/75 via-green-200/75 to-green-300/75">
+                    <section class="container mx-auto pt-10">
+                        <div class="grid items-center justify-center grid-cols-1 sm:grid-cols-[2fr_1fr]">
+                            <!-- Text About Start -->
+                            <div class="flex justify-center items-center">
+                                <p
+                                    class="m-7 p-5 text-sm bg-linear-to-br from-emerald-600 via-teal-600 to-lime-600 rounded-xl text-green-50 lg:rounded-t-full lg:px-25 lg:py-8 lg:rounded-bl-full lg:rounded-br-none lg:text-lg">
+                                    " We are here to make it easy for you to get fresh, healthy, and high-quality fruits
+                                    without any hassle. Our fruits come from carefully selected local farmers and are
+                                    harvested under the best standards to ensure they stay fresh and delicious.
+
+                                    For us, fruit is not just a product—it is part of a healthy lifestyle. That is why
+                                    we
+                                    are always committed to delivering the best fruits with honest, friendly, and fast
+                                    service.
+
+                                    Thank you for trusting us with your fruit needs. We are ready to be your healthy
+                                    companion for you and your family every day. "</p>
+                            </div>
+                            <!-- Text About Ended -->
+
+                            <!-- Container Img About Start -->
+                            <div class="flex justify-center">
+                                <!-- Img About Start -->
+                                <img src="img/petanibuah.png" alt="img-about" class="w-55 lg:w-83">
+                                <!-- Img About Ended -->
+                            </div>
+                            <!-- Container Img About Ended -->
+                        </div>
+                    </section>
+                </div>
+            </div>
+            <!-- ABOUT SECTION HOME ENDED -->
+
+            <!-- FOOTER HOME START -->
+            <footer class="bg-linear-to-br from-emerald-900 via-emerald-800 to-teal-900 text-white">
+                <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-2">
+                                <div class="bg-white/10 p-2 rounded-lg backdrop-blur-sm"><svg
+                                        xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-leaf h-6 w-6 text-emerald-300"
+                                        aria-hidden="true">
+                                        <path
+                                            d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z">
+                                        </path>
+                                        <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+                                    </svg>
+                                </div>
+                                <span class="text-xl font-bold">Fresh Fruits</span>
+                            </div>
+                            <p class="text-emerald-100 text-sm leading-relaxed">Natural Freshness in Every Fruit</p>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold mb-4 text-emerald-300">Quick Links</h3>
+                            <ul class="space-y-2">
+                                <li>
+                                    <a class="text-emerald-100 hover:text-white transition-colors duration-300 text-sm"
+                                        href="home.html" data-discover="true">Home</a>
+                                </li>
+                                <li>
+                                    <a class="text-emerald-100 hover:text-white transition-colors duration-300 text-sm"
+                                        href="MenuAndContact/menu.htmL" data-discover="true">Menu</a>
+                                </li>
+                                <li>
+                                    <a class="text-emerald-100 hover:text-white transition-colors duration-300 text-sm"
+                                        href="MenuAndContact/contact.html" data-discover="true">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold mb-4 text-emerald-300">Contact Us</h3>
+                            <ul class="space-y-3">
+                                <li class="flex items-start space-x-3"><svg xmlns="http://www.w3.org/2000/svg"
+                                        width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-map-pin h-5 w-5 text-emerald-300 shrink-0 mt-0.5"
+                                        aria-hidden="true">
+                                        <path
+                                            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                                        </path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                    <span class="text-emerald-100 text-sm">Jl. Raya Buah Segar No. 123</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        class="lucide lucide-mail h-5 w-5 text-emerald-300 shrink-0 mt-0.5"
+                                        aria-hidden="true">
+                                        <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                                        <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                    </svg>
+                                    <span class="text-emerald-100 text-sm">info@freshfuits.com</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        class="lucide lucide-clock h-5 w-5 text-emerald-300 shrink-0 mt-0.5"
+                                        aria-hidden="true">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12 6 12 12 16 14"></polyline>
+                                    </svg>
+                                    <span class="text-emerald-100 text-sm">Monday - Sunday : 08.00 AM - 20.00 PM</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="mt-12 pt-8 border-t border-emerald-700/50 text-center">
+                        <p class="text-emerald-200 text-sm">© 2026 Fresh Fruits. All Rights Reserved</p>
+                    </div>
+                </div>
+            </footer>
+            <!-- FOOTER HOME ENDED -->
+
+            <!-- ICON WA HOME START -->
+            <button
+                class="fixed bottom-6 right-6 z-50 bg-linear-to-br from-green-500 to-green-600 text-white p-4 rounded-full shadow-2xl hover:shadow-green-500/50 hover:scale-110 transition-all duration-300 group animate-bounce"
+                aria-label="Hubungi via WhatsApp">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-message-circle h-6 w-6 group-hover:rotate-12 transition-transform duration-300"
+                    aria-hidden="true">
+                    <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path>
+                </svg>
+                <span class="absolute -top-1 -right-1 flex h-3 w-3">
+                    <span
+                        class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
+                </span>
+            </button>
+            <!-- ICON WA HOME ENDED -->
+
+            <section aria-label="Notifications alt+T" tabindex="-1" aria-live="polite" aria-relevant="additions text" aria-atomic="false"></section>
+        </div>
+    </div>
+    <!-- CONTAINER CONTENT HOME ENDED -->
+    <div id="overlay" class="fixed inset-0 bg-black/30 hidden sm:hidden"></div>
+
+    <!-- Link JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
